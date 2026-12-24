@@ -12,6 +12,25 @@ export function Presentation() {
             sou <span>{stylist.name}.</span>
           </h1>
 
+          <div className="presentation__visual presentation__visual--mobile">
+            {stylist.photo ? (
+              <img
+                className="presentation__photo"
+                src={stylist.photo}
+                alt={stylist.photoAlt}
+              />
+            ) : (
+              <div
+                className="presentation__photo-placeholder"
+                role="img"
+                aria-label="Espaço reservado para a fotografia da estilista"
+              >
+                <span>Fotografia</span>
+                <span>em breve</span>
+              </div>
+            )}
+          </div>
+
           <span className="presentation__eyebrow">
             {stylist.role}
           </span>
@@ -71,7 +90,7 @@ export function Presentation() {
           </span>
         </div>
 
-        <div className="presentation__visual">
+        <div className="presentation__visual presentation__visual--desktop">
           {stylist.photo ? (
             <img
               className="presentation__photo"

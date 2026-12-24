@@ -119,6 +119,11 @@
   justify-self: end;
 }
 
+/* Controle de visibilidade das fotografias */
+.presentation__visual--mobile {
+  display: none;
+}
+
 .presentation__photo,
 .presentation__photo-placeholder {
   width: 100%;
@@ -207,10 +212,25 @@
     column-gap: 20px;
   }
 
-  .presentation__visual {
+  /* Fotografia mobile */
+  .presentation__visual--mobile {
+    display: block;
     width: 100%;
-    max-width: 280px;
-    justify-self: center;
+    max-width: 190px;
+    margin: 0 auto 24px;
+  }
+
+  .presentation__visual--mobile .presentation__photo,
+  .presentation__visual--mobile .presentation__photo-placeholder {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    border-radius: 14px;
+    overflow: hidden;
+  }
+
+  /* Esconde a versão desktop */
+  .presentation__visual--desktop {
+    display: none;
   }
 
   .presentation__signature {
