@@ -184,7 +184,7 @@
 
   .presentation__container {
     grid-template-columns: 1fr;
-    gap: 38px;
+    gap: 26px;
   }
 
   .presentation__eyebrow {
@@ -208,8 +208,9 @@
   }
 
   .presentation__visual {
-    max-width: none;
     width: 100%;
+    max-width: 280px;
+    justify-self: center;
   }
 
   .presentation__signature {
