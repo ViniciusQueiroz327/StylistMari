@@ -61,4 +61,18 @@ export const portfolio: PortfolioProject[] = [
       "/projetos/UniversoDasSereias/UniversoDasSereias2.mp4",
     ]
   },
+  {
+    id: "RobertoCavalli",
+    title: "Releitura de Roberto Cavalli",
+    description:
+      "O projeto teve como proposta desenvolver uma releitura da marca “Roberto Cavalli”, utilizando o upcycling como principal processo criativo. O conceito foi inspirado na cultura do povo indígena Wajãpi, utilizando a moda como expressão cultural e reflexão sobre a luta dos povos indígenas. Por meio do upcycling, materiais e peças foram transformados e ressignificados: uma das partes superiores foi confeccionada a partir de um sousplat, as miçangas de uma saia foram produzidas com papéis de revistas e outra saia surgiu da união de diferentes calças jeans. Bordados, grafismos e animal prints complementaram a proposta.",
+    images: [
+      "/projetos/RobertoCavalli/RobertoCavalli1.jpeg",
+      "/projetos/RobertoCavalli/RobertoCavalli2.jpeg",
+      "/projetos/RobertoCavalli/RobertoCavalli3.jpeg",
+      "/projetos/RobertoCavalli/RobertoCavalli4.jpeg",
+      "/projetos/RobertoCavalli/RobertoCavalli5.jpeg",
+      "/projetos/RobertoCavalli/RobertoCavalli6.jpeg",
+    ]
+  },
 ];
